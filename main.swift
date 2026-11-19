@@ -9,7 +9,7 @@ import ImageIO
 import ServiceManagement
 import UniformTypeIdentifiers
 
-let appVersion = "1.4.1"
+let appVersion = "1.4.2"
 
 // MARK: - Model
 
