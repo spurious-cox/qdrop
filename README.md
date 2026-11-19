@@ -6,7 +6,7 @@ QDrop doesn't replace AirDrop; it gets you to it faster. Instead of finding the 
 
 ## What QDrop does
 
-- **Drop on the QDrop icon:** the QDrop icon is a dot with radio waves on each side (the same symbol AirDrop uses). Drag files, folders, an image or a link onto it to send them.
+- **Drop on the QDrop icon:** the QDrop icon in the menu bar is a water drop shaped like a Q. Drag files, folders, an image or a link onto it to send them.
 - **Clipboard:** sends whatever you last copied: files, a link, an image or text. The menu shows what's on the clipboard, so you know what you're sending.
 - **Finder Selection:** sends the files and folders selected in Finder.
 - **Files…:** pick files or folders to send from a standard Open window.
@@ -65,7 +65,7 @@ These work from any app, with QDrop running in the background:
 brew install --cask spurious-cox/tap/qdrop
 ```
 
-Its icon, a dot with radio waves on each side, appears at the top right of the screen; QDrop has no Dock icon or window. Click the icon for the menu, or drop things on it to send them. Choose **Open at Login** to keep it there.
+Its icon, a water drop shaped like a Q, appears at the top right of the screen; QDrop has no Dock icon or window. Click the icon for the menu, or drop things on it to send them. Choose **Open at Login** to keep it there.
 
 To give a copy to another Mac nearby, drop the downloaded DMG on the QDrop icon and pick that Mac.
 

@@ -6,6 +6,7 @@ VER=$(sed -n 's/^let appVersion = "\(.*\)"/\1/p' main.swift)
 rm -rf dist; mkdir -p dist/QDrop.app/Contents/{MacOS,Resources}
 swiftc -O -swift-version 5 -target arm64-apple-macos13 main.swift -o dist/QDrop.app/Contents/MacOS/QDrop
 ICONKEY=""
+for f in icon/MenuIcon*.png(N); do cp "$f" dist/QDrop.app/Contents/Resources/; done
 if [[ -f icon/AppIcon.icns ]]; then cp icon/AppIcon.icns dist/QDrop.app/Contents/Resources/AppIcon.icns; ICONKEY="<key>CFBundleIconFile</key><string>AppIcon</string>"; fi
 cat > dist/QDrop.app/Contents/Info.plist <<PL
 <?xml version="1.0" encoding="UTF-8"?>

@@ -9,7 +9,7 @@ import ImageIO
 import ServiceManagement
 import UniformTypeIdentifiers
 
-let appVersion = "1.4.2"
+let appVersion = "1.4.3"
 
 // MARK: - Model
 
@@ -132,7 +132,10 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate, NSShar
         sweepOwned()
         statusItem = NSStatusBar.system.statusItem(withLength: NSStatusItem.squareLength)
         if let b = statusItem.button {
-            b.image = NSImage(systemSymbolName: "dot.radiowaves.left.and.right", accessibilityDescription: "QDrop")
+            // The Q-drop from the app icon, drawn as a one-color template so it matches the menu bar.
+            b.image = Bundle.main.image(forResource: "MenuIcon")
+                ?? NSImage(systemSymbolName: "dot.radiowaves.left.and.right", accessibilityDescription: "QDrop")
+            b.image?.accessibilityDescription = "QDrop"
             b.image?.isTemplate = true
             b.toolTip = "QDrop: drop things here to AirDrop them"
             // A transparent view over the icon accepts drops; clicks on it still open the menu.
