@@ -99,6 +99,10 @@ cd qdrop
 
 `build.sh` needs the Xcode command line tools and a code-signing identity (edit `SIGN_ID`, or use `-` for an ad hoc signature). The whole app is one file, `main.swift`.
 
+## Privacy
+
+QDrop collects no data. See the [privacy policy](PRIVACY.md).
+
 ## License
 
 MIT license, © 2026 Tim McCoy. See [LICENSE](LICENSE).
